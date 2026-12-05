@@ -35,4 +35,5 @@ The server is on a university network, so Tailscale is used to keep it private a
 
 Not part of the PC, but associated with the build:
 
-- Amazon Basics replacement power cord, 3-prong, 18 AWG, 125V, 10 ft (~$6.99)
+- Amazon Basics replacement power cord, 3-prong, 18 AWG, 125V, 10 ft ($6.99)
+- SATA III cable, 0.5m, 4-pack ($6.19, AliExpress)
