@@ -1,0 +1,12 @@
+# FreeCAD backups and recovery files
+*.FCBak
+*.FCStd[0-9]*
+*.FCStd.lock
+*.FCStd~
+Case/Case.[0-9]*-[0-9]*/
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*~
+.~lock.*
